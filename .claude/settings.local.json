@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(claude-api)",
+      "Bash(./tools/env-check.sh)",
+      "Bash(echo \"--- exit: $? \\(expected 1, no env yet\\) ---\")",
+      "Bash(command -v tree yazi lf ranger broot)",
+      "Bash(npx --yes create-next-app@latest . --ts --app --tailwind --eslint --no-src-dir --import-alias \"@/*\" --use-npm --yes --skip-install)",
+      "Bash(npx --yes create-next-app@latest /tmp/claude-1000/-var-home-ts-SOURCE-ais-lead-qualifier-full-stack/d44365aa-e43d-47a0-84ff-da373f7fe8f9/scratchpad/nextscaffold --ts --app --tailwind --eslint --no-src-dir --import-alias @/* --use-npm --yes --skip-install)",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const s=require\\('@trigger.dev/sdk'\\); console.log\\(['task','tasks','logger','schemaTask'].map\\(k=>k+': '+typeof s[k]\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(timeout 90 npx --yes trigger.dev@latest whoami)",
+      "Bash(timeout 90 npx --yes trigger.dev@latest init --help)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"tsc exit: $? \\(0 = clean\\)\")",
+      "Read(//tmp/**)",
+      "Bash(python3 -)",
+      "Bash(timeout 120 npx --yes trigger.dev@latest env list --env prod)"
+    ]
+  }
+}
