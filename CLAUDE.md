@@ -43,7 +43,6 @@ Never put Trigger.dev task code in `workflows/`.
 CLAUDE.md               ← you are here
 workflows/              ← WAT: instructions (how to build/operate)
 tools/                  ← WAT: scripts
-prompts.log             ← every user prompt, appended by a UserPromptSubmit hook
 
 app/                    ← Next.js App Router (deployed to Vercel)
   page.tsx              ← the lead form + result view
@@ -149,8 +148,6 @@ Default rubric (assumption — see *Open questions*):
 - **Never commit secrets.** `.env.local` is gitignored; `.env.example` documents the keys.
 - **Deploys are outward-facing.** Do not run `trigger.dev deploy`, `vercel --prod`, or push
   to `main` unless explicitly asked.
-- Every user prompt is appended to `prompts.log` by a `UserPromptSubmit` hook configured in
-  `.claude/settings.local.json`. Leave it alone.
 
 ## Environment variables
 

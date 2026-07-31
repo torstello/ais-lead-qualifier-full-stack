@@ -13,7 +13,7 @@ and shows the task registered.
    ```
 
    **It will refuse** — it rejects any directory containing files it considers conflicting
-   (`CLAUDE.md`, `prompts.log`, `tools/`, `workflows/`). Scaffold into a temp directory and
+   (`CLAUDE.md`, `tools/`, `workflows/`). Scaffold into a temp directory and
    copy in, excluding the template's own `CLAUDE.md`, `AGENTS.md`, and `.git`:
 
    ```bash

@@ -43,3 +43,6 @@ next-env.d.ts
 .trigger
 # keep the documented template committed
 !.env.example
+
+# local prompt log — the logging hook was removed; kept out of the repo
+prompts.log
